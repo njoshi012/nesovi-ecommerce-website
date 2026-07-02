@@ -1,0 +1,17 @@
+# --- Secrets / local config (NEVER commit) ---
+config/config.php
+
+# --- Uploaded media (keep the folder + its .htaccess, ignore uploads) ---
+assets/uploads/*
+!assets/uploads/.htaccess
+
+# --- Local / temp / editor ---
+*.log
+*.bak
+*.tmp
+cookies*.txt
+_reset_*.php
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

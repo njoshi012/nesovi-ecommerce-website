@@ -1,0 +1,85 @@
+/* Nesovi Admin — standalone styling (independent of storefront CSS) */
+:root{
+  --ink:#1c1a17; --paper:#f6f4f0; --card:#ffffff; --line:#e5e0d8;
+  --copper:#a9714b; --copper-d:#8a5a38; --grey:#8b8578; --ok:#2f7d4f;
+  --warn:#b4791f; --err:#b23b3b;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Jost',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  background:var(--paper);color:var(--ink);font-size:14px;line-height:1.5}
+a{color:var(--copper-d);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* Top bar */
+.adm-top{display:flex;justify-content:space-between;align-items:center;
+  padding:12px 22px;background:var(--ink);color:#fff}
+.adm-brand{letter-spacing:.22em;font-weight:500}
+.adm-brand span{color:var(--copper);font-size:11px;letter-spacing:.28em;margin-left:6px}
+.adm-top-right a{color:#e9e4dc;font-size:12px;margin-left:18px}
+.adm-top-right a:hover{color:#fff}
+
+/* Shell */
+.adm-shell{display:flex;min-height:calc(100vh - 49px)}
+.adm-side{width:190px;background:var(--card);border-right:1px solid var(--line);padding:16px 0;flex-shrink:0}
+.adm-side a{display:block;padding:10px 22px;color:var(--ink);font-size:13px;border-left:3px solid transparent}
+.adm-side a:hover{background:var(--paper);text-decoration:none}
+.adm-side a.active{border-left-color:var(--copper);background:var(--paper);font-weight:500}
+.adm-main{flex:1;padding:28px 32px;max-width:1100px}
+
+h1{font-size:22px;font-weight:500;margin:0 0 4px}
+.sub{color:var(--grey);margin:0 0 22px;font-size:13px}
+h2{font-size:16px;font-weight:500;margin:26px 0 12px}
+
+/* Cards / KPI */
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.kpi .n{font-size:26px;font-weight:500}
+.kpi .l{color:var(--grey);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+
+/* Table */
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{background:var(--paper);font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--grey)}
+tr:last-child td{border-bottom:none}
+td img.thumb{width:44px;height:44px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+
+/* Forms */
+input[type=text],input[type=email],input[type=number],input[type=password],input[type=url],select,textarea{
+  width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:7px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--copper)}
+label{display:block;font-size:12px;color:var(--grey);margin-bottom:4px}
+.field{margin-bottom:14px}
+.inline-input{width:92px;padding:6px 8px}
+.btn{display:inline-block;padding:9px 16px;border-radius:8px;border:1px solid var(--ink);
+  background:var(--ink);color:#fff;font:inherit;font-size:13px;cursor:pointer}
+.btn:hover{background:#000;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.copper{background:var(--copper);border-color:var(--copper)}
+.btn.sm{padding:5px 11px;font-size:12px}
+.btn.danger{background:var(--err);border-color:var(--err)}
+
+/* Badges */
+.badge{display:inline-block;padding:2px 9px;border-radius:20px;font-size:11px;font-weight:500}
+.badge.ok{background:#e5f2ea;color:var(--ok)}
+.badge.warn{background:#faf1dd;color:var(--warn)}
+.badge.err{background:#f9e7e7;color:var(--err)}
+.badge.muted{background:#efece6;color:var(--grey)}
+
+/* Alerts */
+.alert{padding:11px 15px;border-radius:8px;margin-bottom:18px;font-size:13px}
+.alert.ok{background:#e5f2ea;color:#215c3a;border:1px solid #bfe0cd}
+.alert.err{background:#f9e7e7;color:#8f2b2b;border:1px solid #edc7c7}
+
+/* Login */
+.login-wrap{max-width:360px;margin:8vh auto;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:34px 30px}
+.login-wrap .brand{text-align:center;letter-spacing:.24em;font-size:20px;margin-bottom:2px}
+.login-wrap .brand small{display:block;letter-spacing:.28em;font-size:10px;color:var(--copper);margin-top:4px}
+.login-wrap h1{text-align:center;font-size:16px;margin:18px 0 20px;color:var(--grey);font-weight:400}
+
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.muted{color:var(--grey)}
+.right{text-align:right}
+small.hint{color:var(--grey);font-size:11px}
+img.hero-preview{max-width:100%;border:1px solid var(--line);border-radius:8px;margin-top:8px}

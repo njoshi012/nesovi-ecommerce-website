@@ -1,0 +1,8 @@
+# Block ALL direct access to this folder from the browser.
+# config.php (with your DB password + Shiprocket keys) must never be reachable via URL.
+Require all denied
+
+<IfModule !mod_authz_core.c>
+    Order deny,allow
+    Deny from all
+</IfModule>

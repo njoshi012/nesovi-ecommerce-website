@@ -1,0 +1,5 @@
+Order deny,allow
+Deny from all
+<FilesMatch "\.(jpe?g|png|webp|gif)$">
+  Require all granted
+</FilesMatch>
