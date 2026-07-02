@@ -11,6 +11,7 @@ assets/uploads/*
 *.tmp
 cookies*.txt
 _reset_*.php
+nesovi-dev-server.ps1
 .vscode/
 .idea/
 .DS_Store
